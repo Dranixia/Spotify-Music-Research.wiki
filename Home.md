@@ -1,1 +1,1 @@
-Welcome to the dranixia wiki!
+Welcome to the UCU Semester Project wiki!
